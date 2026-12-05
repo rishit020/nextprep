@@ -19,7 +19,7 @@ export function SiteNav() {
           priority
           className="h-[25px] w-[25px] shrink-0 md:h-[27px] md:w-[27px]"
         />
-        IV
+        Ivied
       </p>
     </header>
   );
